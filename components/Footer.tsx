@@ -1,10 +1,12 @@
 "use client";
 import React, { memo, useMemo } from "react";
+import Image from "next/image";
 import GithubIcon from "./ui/github-icon";
 import CodeXmlIcon from "./ui/code-xml-icon";
 import TwitterXIcon from "./ui/twitter-x-icon";
 import LinkedinIcon from "./ui/linkedin-icon";
-
+import darkSignature from "@/public/Images/darkmodeSignature.webp";
+import lightSignature from "@/public/Images/lightmodeSignature.webp";
 
 import {
   Tooltip,
@@ -72,13 +74,32 @@ export const Footer = memo(() => {
   return (
     <div className="container mx-auto px-4 py-8 mt-10">
       <div>
-        <img
+        {/* <img
           src="/signature.svg"
           alt="signature"
           className="mx-auto"
           width={180}
           height={80}
-        />
+        /> */}
+        <div className="flex pl-5 justify-center">
+          <Image
+            src={lightSignature}
+            alt="Footer image for light mode"
+            width={180}
+            height={80}
+            className="block dark:hidden"
+            priority
+          />
+          <Image
+            src={darkSignature}
+            alt="Footer image for dark mode"
+            width={180}
+            height={80}
+            className="hidden dark:block"
+            priority
+          />
+        </div>
+
       </div>
       <p className="text-center text-sm md:text-base">Connect with me</p>
       <div className="flex gap-4 md:gap-3 pt-2 justify-center">
