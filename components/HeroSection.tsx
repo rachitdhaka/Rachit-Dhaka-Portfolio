@@ -25,8 +25,8 @@ export const HeroSection = memo(() => {
   const age = useMemo(() => calculateAge(), []);
 
   return (
-    <div className="px-2 py-4 flex flex-col md:flex-row justify-center items-center gap-6 md:gap-0">
-      <div className="flex-shrink-0">
+    <div className="px-2 py-4 flex  md:flex-row justify-center items-center gap-6 md:gap-0">
+      <div className="flex shrink-0">
         <Image
           src={dp}
           alt="Rachit Dhaka Image"

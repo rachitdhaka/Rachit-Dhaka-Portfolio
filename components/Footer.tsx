@@ -74,13 +74,7 @@ export const Footer = memo(() => {
   return (
     <div className="container mx-auto px-4 py-8 mt-10">
       <div>
-        {/* <img
-          src="/signature.svg"
-          alt="signature"
-          className="mx-auto"
-          width={180}
-          height={80}
-        /> */}
+        
         <div className="flex pl-5 justify-center">
           <Image
             src={lightSignature}

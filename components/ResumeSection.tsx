@@ -15,8 +15,8 @@ export const ResumeSection = memo(() => {
   }, []);
 
   return (
-    <div className="py-4 px-2 flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
-      <Button className="cursor-pointer w-full sm:w-auto " asChild>
+    <div className="py-4 px-2 flex  sm:flex-row gap-2 w-full sm:w-auto">
+      <Button className="cursor-pointer w-fit sm:w-auto " asChild>
         <Link href="/Documents/Resume.pdf" download="Rachit_Dhaka_Resume.pdf">
           <FileDescriptionIcon />
           Resume
@@ -25,7 +25,7 @@ export const ResumeSection = memo(() => {
 
 
       <button
-        className="cursor-pointer bg-secondary text-secondary-foreground hover:bg-secondary/80 h-9 px-4 py-2 has-[>svg]:px-3 rounded-md flex items-center gap-2 "
+        className="cursor-pointer bg-secondary text-secondary-foreground hover:bg-secondary/80 h-9 px-4 py-2 has-[>svg]:px-3 rounded-md flex items-center gap-2 w-fit"
         onClick={handleGetInTouch}
       >
         <SendIcon />
