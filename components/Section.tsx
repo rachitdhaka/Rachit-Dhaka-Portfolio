@@ -19,7 +19,8 @@ export default function Section() {
     { label: "Home", href: "/" },
     { label: "Projects", href: "/projects" },
     { label: "Github", href: "https://github.com/rachitdhaka" },
-    { label: "Content", href: "/content" },
+    // { label: "Content", href: "/content" },
+    { label: "Inspiration", href: "/inspiration" },
   ] as const;
 
   return (

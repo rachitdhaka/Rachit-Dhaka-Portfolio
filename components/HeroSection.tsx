@@ -47,8 +47,13 @@ export const HeroSection = memo(() => {
           Rachit Dhaka
         </h1>
         <div className="text-neutral-600 dark:text-neutral-400 tracking-tight text-sm md:text-[15px]">
-          {age}, Chennai / Nagaur | <FlipWords words={[...words]} />
+          {age}, Bangalore / Chennai / Jaipur  
         </div>
+
+        {/* here is the flip word wala feature , turned of right now  */}
+        {/* <div>
+          <FlipWords words={[...words]} />
+        </div> */}
       </div>
     </div>
   );

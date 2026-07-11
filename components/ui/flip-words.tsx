@@ -139,7 +139,7 @@ export const FlipWords = memo(
               exit={wordVariants.exit}
               transition={springTransition}
               className={cn(
-                "z-10 inline-block relative text-left text-neutral-900 dark:text-neutral-100 px-2",
+                "z-10 inline-block relative text-left text-neutral-900 dark:text-neutral-100 ",
                 className
               )}
               style={{ willChange: "transform, opacity, filter" }}
