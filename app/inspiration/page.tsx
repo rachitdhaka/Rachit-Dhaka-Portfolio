@@ -13,14 +13,14 @@ const inspirations: InspirationItem[] = [
     name: "Harkirat Singh",
     description:
       "Backend systems and engineering thinking in depth .",
-    link: "https://harkirat.dev/",
+    link: "https://x.com/kirat_tw",
     logo: "https://res.cloudinary.com/durdjjub3/image/upload/v1783779979/hero-img_tjxvj1.webp",
   },
   {
     name: "Manu Arora",
     description:
       "Design engineering with exceptional craftsmanship which people remeber",
-    link: "https://www.manuarora.in/",
+    link: "https://x.com/mannupaaji",
     logo: "https://res.cloudinary.com/durdjjub3/image/upload/v1783779978/manu_xjomez.webp",
   },
   {
