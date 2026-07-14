@@ -11,15 +11,14 @@ type InspirationItem = {
 const inspirations: InspirationItem[] = [
   {
     name: "Harkirat Singh",
-    description:
-      "Backend systems and engineering thinking in depth .",
+    description:"Backend systems and engineering thinking in depth .",
     link: "https://x.com/kirat_tw",
     logo: "https://res.cloudinary.com/durdjjub3/image/upload/v1783779979/hero-img_tjxvj1.webp",
   },
   {
     name: "Manu Arora",
     description:
-      "Design engineering with exceptional craftsmanship which people remeber",
+      "Design engineering with exceptional craftsmanship ",
     link: "https://x.com/mannupaaji",
     logo: "https://res.cloudinary.com/durdjjub3/image/upload/v1783779978/manu_xjomez.webp",
   },
@@ -40,10 +39,10 @@ const inspirations: InspirationItem[] = [
 export default function inspirationPage() {
   return (
     <Container>
-       <p className="text-foreground pt-4 text-base">
+      <p className="text-foreground pt-4 text-base">
           My personal corner of internet obsessions—people who inspire me, tools that save me, websites I binge, and other rabbit holes worth falling into. Updated whenever I discover something cool.
         </p>
-      
+       
         <div className="mt-8 flex flex-col gap-4">
           {inspirations.map((item, index) => (
             <Link
@@ -52,11 +51,11 @@ export default function inspirationPage() {
               target="_blank"
               className="group flex items-center gap-2"
             >
-              <div className="mr-2 flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-md bg-linear-to-b from-neutral-50 to-neutral-100 shadow-sm ring-1 shadow-black/10 ring-black/10 md:size-8">
+              <div className="mr-2 flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-full bg-linear-to-b from-neutral-50 to-neutral-100 shadow-sm ring-1 shadow-black/10 ring-black/10 md:size-8">
                 <img
                   src={item.logo}
-                  alt={`${item.name} logo`}
-                  className=" "
+                  alt={item.name}
+                  className="h-full w-full object-cover"
                 />
               </div>
               <div className="flex flex-col items-start gap-2 md:flex-row md:items-center">
@@ -69,7 +68,8 @@ export default function inspirationPage() {
             </Link>
           ))}
         </div>
-        
+
     </Container>
   );
 }
+// 

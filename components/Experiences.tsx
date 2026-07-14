@@ -1,6 +1,5 @@
 "use client";
 import React, { memo, useMemo } from "react";
-import Image from "next/image";
 import gfg from "@/public/Images/gfglogo.png";
 import ck from "@/public/Images/ck.jpeg";
 import vp from "@/public/Images/VARTAA.png";
@@ -9,11 +8,20 @@ import { Heading } from "./ui/Heading";
 // Move static data outside component
 const experienceData = [
   {
+    id: 4,
+    name: "Microland",
+    position: "Engineer Trainee",
+    logo: "https://www.microland.com/assets/images/favicon.png",
+    link:"https://www.microland.com/",
+    sd: "Aug 2026",
+    ed: "Present",
+  },
+  {
     id: 1,
     name: "GeeksForGeeks SRM RMP",
-    position: "Core Member - Head of Operations",
+    position: "Mentor - Core Member : Head of Operations",
     link: "https://gfgsrmrmp.vercel.app/",
-    logo: gfg,
+    logo: "https://gfgsrmrmp.vercel.app/gfgscLogo.png",
     sd: "Aug 2024",
     ed: "Apr 2025",
   },
@@ -42,12 +50,14 @@ const ExperienceItem = memo(
     <div className="flex items-center gap-4 flex-wrap sm:flex-nowrap">
       {/* Logo */}
       <div className="w-10 h-10 shrink-0">
-        <Image
-          src={experience.logo}
+        <img
+          src={
+            typeof experience.logo === "string"
+              ? experience.logo
+              : experience.logo.src
+          }
           alt={experience.name}
           className="w-full h-full object-cover rounded-full"
-          width={40}
-          height={40}
           loading="lazy"
         />
       </div>
@@ -78,7 +88,7 @@ const ExperienceItem = memo(
         {experience.sd} <span className="mx-1">-</span> {experience.ed}
       </div>
     </div>
-  )
+  ),
 );
 ExperienceItem.displayName = "ExperienceItem";
 
@@ -89,7 +99,7 @@ export const Experiences = memo(() => {
       experienceData.map((experience) => (
         <ExperienceItem key={experience.id} experience={experience} />
       )),
-    []
+    [],
   );
 
   return (

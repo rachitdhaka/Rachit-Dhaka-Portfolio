@@ -18,10 +18,10 @@ export default function Home() {
     <Container>
       <Introduction />
       <ResumeSection />
-      <ProjectSection />
-      <Github />
-      <SkillsAbout />
       <Experiences />
+      <Github />
+      <ProjectSection />
+      <SkillsAbout />
       <Hackthon />
       <Footer />
     </Container>
