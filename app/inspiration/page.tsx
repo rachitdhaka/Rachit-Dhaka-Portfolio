@@ -26,7 +26,7 @@ const inspirations: InspirationItem[] = [
     name: "Love Babbar",
     description: "The reason of mastering DSA fundamentals.",
     link: "https://www.youtube.com/@LoveBabbar",
-    logo: "https://res.cloudinary.com/durdjjub3/image/upload/v1783779978/29489915_x0arze.webp",
+    logo: "https://media.licdn.com/dms/image/v2/D5603AQEO10ue8NTlBw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1714135658517?e=1785974400&v=beta&t=CQGzgLgfuWpDRBnNdKfQqBWrU20Ils1PoWe4VeXstj0",
   },
   {
     name: "Striver - Raj Vikramaditya",
