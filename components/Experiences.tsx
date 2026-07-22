@@ -4,6 +4,7 @@ import gfg from "@/public/Images/gfglogo.png";
 import ck from "@/public/Images/ck.jpeg";
 import vp from "@/public/Images/VARTAA.png";
 import { Heading } from "./ui/Heading";
+import WorkingBadge from "./WorkingBadge";
 
 // Move static data outside component
 const experienceData = [
@@ -15,6 +16,7 @@ const experienceData = [
     link:"https://www.microland.com/",
     sd: "Aug 2026",
     ed: "Present",
+    currentWorking: true,
   },
   {
     id: 1,
@@ -24,6 +26,7 @@ const experienceData = [
     logo: "https://gfgsrmrmp.vercel.app/gfgscLogo.png",
     sd: "Aug 2024",
     ed: "Apr 2025",
+    currentWorking: false,
   },
   {
     id: 2,
@@ -33,6 +36,7 @@ const experienceData = [
     logo: vp,
     sd: "Dec 2023",
     ed: "Mar 2024",
+    currentWorking: false,
   },
   {
     id: 3,
@@ -41,6 +45,7 @@ const experienceData = [
     logo: ck,
     sd: "Nov 2022",
     ed: "Jul 2024",
+    currentWorking: false,
   },
 ] as const;
 
@@ -82,7 +87,12 @@ const ExperienceItem = memo(
           {experience.position}
         </p>
       </div>
+     
+      <div>
+        {experience.currentWorking ? <WorkingBadge/> : null}
+      </div>
 
+      
       {/* Date Range */}
       <div className="text-neutral-400 text-xs shrink-0 whitespace-nowrap">
         {experience.sd} <span className="mx-1">-</span> {experience.ed}

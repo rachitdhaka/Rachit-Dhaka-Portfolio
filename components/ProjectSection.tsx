@@ -112,16 +112,7 @@ const ProjectArray = [
     techStack: ["JavaScript", "React", "Tailwind", "Solidity"],
     githubUrl: "https://github.com/rachitdhaka/Drop-Service---Orbit-Us",
   },
-  {
-    id: 6,
-    name: "Eth Link",
-    detail:
-      "Decentralised Job Seacrhing Portal - ETHLink leverages Web3 to offer a secure, trust-based job search platform with verified companies and candidates.",
-    thumbanail: ethlink,
-    url: "https://eth-link-vcpn.vercel.app/",
-    techStack: ["JavaScript", "React", "Tailwind", "Solidity", "Web3"],
-    githubUrl: "https://github.com/rachitdhaka/EthLink",
-  },
+ 
 ] as const;
 
 // Static icon map defined outside component
