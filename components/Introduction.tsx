@@ -51,33 +51,32 @@ export const Introduction = memo(() => {
   return (
     <div className="py-4 px-2 tracking-wide text-sm md:text-base text-muted-foreground dark:text-neutral-300">
       <div>
-        I’m a software engineer building thoughtful digital experiences for the
-        web. I enjoy turning ideas into products, learning new technologies, and
-        solving problems through code.
+        I'm a software engineer who enjoys turning ideas into products that
+        solve real problems. Most of my time is spent building websites,
+        creating clean and intuitive user experiences, and exploring new
+        technologies that push me to grow.
       </div>
-
       <div className="mt-3">
-        Over the years, I’ve explored problem-solving, software engineering,
-        mentoring through the{" "}
-        <Tooltip
-          containerClassName="text-neutral-800  text-sm tracking-tight dark:text-neutral-400"
-          content={<TooltipCard />}
+        Currently, I work at Microland. Outside of work, I'm usually building
+        side projects, sharing my journey on{" "}
+        <a
+          href="https://x.com/profile/rachitdhaka"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-base md:text-lg text-black dark:text-white"
         >
-          <Link
-            href="https://gfgsrmrmp.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline text-base md:text-lg text-black dark:text-white"
-          >
-            GeeksforGeeks SRM RMP
-          </Link>
-        </Tooltip>{" "}
-        community, and participating in hackathons where fast-paced building and
-        collaboration excite me the most.
-      </div>
-
-      <div className="mt-3">
-        I also started{" "}
+          X
+        </a>{" "}
+        and{" "}
+        <a
+          href="https://instagram.com/rachit.code"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-base md:text-lg text-black dark:text-white"
+        >
+          Instagram
+        </a>
+        , or recording{" "}
         <Tooltip
           containerClassName="text-neutral-800  text-sm tracking-tight dark:text-neutral-400"
           content={<PodcastTooltipCard />}
@@ -88,18 +87,13 @@ export const Introduction = memo(() => {
             rel="noopener noreferrer"
             className="underline text-base md:text-lg text-black dark:text-white"
           >
-            Vartalaap Podcast
+            Podcast
           </Link>
         </Tooltip>{" "}
-        during college. Probably debugging something that broke for absolutely
-        no reason right now. If not, I’m likely scrolling X pretending it’s
-        “research.” Let’s connect on <a href="https://x.com/profile/rachitdhaka" target="_blank" rel="noopener noreferrer" className="underline text-base md:text-lg text-black dark:text-white">X</a> or <a href="https://instagram.com/rachit.code" target="_blank" rel="noopener noreferrer" className="underline text-base md:text-lg text-black dark:text-white">Instagram</a>.
+        I'm always looking for the next idea worth building.
       </div>
 
-
-      <div>
-        
-      </div>
+      <div></div>
     </div>
   );
 });
