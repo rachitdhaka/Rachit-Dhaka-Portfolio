@@ -18,18 +18,16 @@ export default function Section() {
   const navlinks = [
     { label: "Home", href: "/" },
     { label: "Projects", href: "/projects" },
-    { label: "Github", href: "https://github.com/rachitdhaka" },
-    // { label: "Content", href: "/content" },
-    { label: "Inspiration", href: "/inspiration" },
   ] as const;
 
   return (
     <div className="px-2  flex justify-between items-center">
-      <div className="flex gap-4">
+      <nav aria-label="Main navigation" className="flex gap-4">
         {navlinks.map((item) => (
           <Link
             key={item.label}
             href={item.href}
+            aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
             className={cn(
               "group relative inline-flex items-center transition-colors",
               isActivePath(pathname, item.href)
@@ -48,7 +46,7 @@ export default function Section() {
             />
           </Link>
         ))}
-      </div>
+      </nav>
       <div>
         <AnimatedThemeToggler/>
       </div>
